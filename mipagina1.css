@@ -1,0 +1,51 @@
+ /* Estilos básicos para limpiar la página */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* El encabezado (Header) */
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* El área principal (Main) con Flexbox para alinear las fotos */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center; /* Centra las cajas */
+    align-items: center;
+    gap: 30px; /* Espacio entre las fotos */
+    padding: 40px;
+}
+
+/* Las cajas de las imágenes */
+.contenedor-imagen {
+    background-color: white;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    width: 300px;
+}
+
+img {
+    width: 100%; /* La imagen se ajusta al ancho de la caja */
+    height: auto;
+    border-radius: 4px;
+}
+
+/* El pie de página (Footer) */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
